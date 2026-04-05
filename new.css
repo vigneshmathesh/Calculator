@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+    background-color: rgb(145, 145, 243);
+}
+.tte{
+    font-size: 30px;
+    font-weight: bold;
+   color: rgba(225, 71, 15, 0.725);
+   text-align: center;
+   background-color: antiquewhite;
+   font-style: italic;
+   text-shadow: 1px 1px 1px black;
+
+}
+.uses{
+    background-color: antiquewhite;
+    width: 100px;
+    height: 35px;
+    font-style: oblique;
+    font-size: 14px;
+    border-radius: 10px;
+    font-weight: bolder;
+    border: 3px solid black;
+}
+
+.uses:hover{
+        background-color: rgb(236, 238, 94);
+    }
+.design{
+    background-color: antiquewhite;
+    width: auto;
+    height: 75px;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.h1{
+    font-size: 30px;
+    font-weight: bold;
+   color: rgb(46, 44, 43);
+   text-align: center;
+  margin-top: 200px;
+   font-style: italic;
+}
+.calciintro{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.calci{
+    height: auto;
+    width: 300px;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+.log{
+ text-align: center;
+margin-top: 20px;}
+.stt{
+    background-color: antiquewhite;
+    width: 159px;
+    height: 35px;
+    font-style: oblique;
+    font-size: 13px;
+    border-radius: 10px;
+    font-weight: bolder;
+    border: 3px solid black;
+   
+}
+ .stt:hover{
+        background-color: rgb(156, 247, 111);
+    }
+.logo{
+    height: 30px;
+    justify-content:right;
+}

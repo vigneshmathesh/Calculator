@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   
+}
+body {
+  background-color: rgb(109, 219, 219);
+}
+.box1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100px;
+    background-color: rgb(161, 186, 212);
+    border-bottom: 4px solid black;
+}
+.b1c{
+    background-color: rgb(209, 199, 199);
+    border: 3px solid black;
+    border-radius: 8px;
+    padding: 5px;;
+}
+.box2{
+     background: #5d9bd1;
+  padding: 20px;
+  margin:100px 600px;
+  border-radius: 20px;
+  text-align: center;
+
+}
+.box3{
+    display: grid;
+    grid-template-columns: repeat(3, 80px);
+    gap: 10px;
+    justify-content: center;
+    margin-top: 20px;
+   
+}
+.number{
+    padding: 15px;
+    background-color: rgb(193, 157, 179);
+    font-size: 15px;
+}
+
+.operator{
+    background-color: rgb(244, 212, 35);
+    padding: 15px;
+}
+.total{
+    background-color: rgb(35, 244, 35);
+    padding: 15px;
+    font-size: 15px;
+}
+.back{
+    background-color: rgb(244, 35, 35);
+     padding: 15px;
+    font-size: 15px;
+}
+.overall{
+    background-color: royalblue;
+     padding: 15px;
+    font-size: 15px;
+  
+}
+button:hover{
+  
+    transform: scale(1.04);
+    border-radius: 8px;
+}
+#display{
+    width: 270px;
+    height: 50px;
+    border-radius: 10px;
+    border: 2px solid black;
+     background-color: rgb(229, 184, 112);
+  font-size: 20px;
+    text-align: right;
+}
