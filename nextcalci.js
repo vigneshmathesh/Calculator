@@ -24,23 +24,24 @@ function numbers(input) {
         display.value += input;
     }
 }
-function calculate() {
+function calculation() {
 
     let num1 = Number(firstnumber);
     let num2 = Number(secondnumber);
     let total;
 
-    if (operator === "/" && num2 === 0) {
-        display.value = "Not divided by zero";
-        return;}
 
     if (operator === "+") total = num1 + num2;
     else if (operator === "-") total = num1 - num2;
     else if (operator === "*") total = num1 * num2;
     else if (operator === "/") total = num1 / num2;
     else return;
-
-    display.value = total;
+    
+    if (operator === "/" && num2 === 0) {
+        display.value = "Not divided by zero";
+        return;}
+ display.value = total;
+    
    firstnumber = total.toString();
     operator = "";
     secondnumber = "";
