@@ -47,7 +47,7 @@ function calculate() {
  
 }
  function cleardisplay() {
-    display.input = "";
+    display.value = "";
     firstnumber  = "";
     operator = "";
     secondnumber = "";
